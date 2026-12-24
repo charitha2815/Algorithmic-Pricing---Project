@@ -14,3 +14,4 @@
 **Dec 20 Onwards:** Build interactive Power BI executive dashboard (`Pricing_Dashboard.pbix`) with custom DAX measures and prepare final causal pricing report.
 **Dec 22 (Power BI DAX & Layout Design)**: Created custom DAX measures (Actual Revenue, Counterfactual Revenue, Causal Revenue Lift, Revenue Lift %) and structured the executive dashboard layout.
 **Dec 23 (Power BI Dashboard Completion):** Finalized Pricing_Dashboard.pbix visual diagnostics comparing actual vs. counterfactual revenue trajectories and category-level lift.
+**Dec 24 (Final Documentation & Report Wrap-Up):** Updated repository documentation, finalized Causal_Pricing_Report.pdf with executive recommendations, and completed Project 1 deliverables.
