@@ -15,3 +15,5 @@
 **Dec 22 (Power BI DAX & Layout Design)**: Created custom DAX measures (Actual Revenue, Counterfactual Revenue, Causal Revenue Lift, Revenue Lift %) and structured the executive dashboard layout.
 **Dec 23 (Power BI Dashboard Completion):** Finalized Pricing_Dashboard.pbix visual diagnostics comparing actual vs. counterfactual revenue trajectories and category-level lift.
 **Dec 24 (Final Documentation & Report Wrap-Up):** Updated repository documentation, finalized Causal_Pricing_Report.pdf with executive recommendations, and completed Project 1 deliverables.
+**Dec 25 – Dec 27 (Review Readiness & Code Audit)**: Verified repository structure, cross-checked SQL/Python/Power BI alignment, and rehearsed technical walkthrough.
+* **Dec 28 (Session 9 – Data Visualization & Week 1–2 Review Window):** Attended session on clustered bar and line chart diagnostics, cross-verified visual consistency with `Pricing_Dashboard.pbix`, and finalized readiness for the Dec 28 – Jan 5 review window.
