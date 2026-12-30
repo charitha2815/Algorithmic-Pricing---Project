@@ -15,3 +15,4 @@
 **Data Validation:** Verified missing values, schema consistency, and outlier bounds prior to modeling.
 **Feature Scaling:** Benchmarked Min-Max Normalization and Z-Score Standardization for price elasticity.
 Casual_DAG.png — Directed Acyclic Graph illustrating causal relationships between price, rating, and demand.
+**Dec 29 (Report Finalization):** Compiled 3-page executive PDF report with cover page and visual diagnostics.
