@@ -9,3 +9,4 @@
 * `EXECUTIVE_SUMMARY.md` & `BUSINESS_RECOMMENDATIONS.md` — Key financial outcomes (+$55.05K lift) and category-level pricing strategies.
 * `CAUSAL_METHODOLOGY.md`, `PREPROCESSING.md` & `MODEL_METRICS.md` — Technical notes on feature scaling, DoWhy DAG, EconML DML, and MSPE validation.
 * `DAX_MEASURES.md` — Power BI DAX formulas for revenue lift calculation.
+* `Eliminated competitor pricing spillover bias using causal inference.
