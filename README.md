@@ -26,3 +26,6 @@
 * Price-sensitive segments like `garden_tools` require competitor-matched pricing to prevent volume loss.
 * Combining SQL benchmarking, Causal ML, and Power BI DAX provides an auditable decision engine.
 
+## Future Scope
+
+
