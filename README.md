@@ -10,3 +10,4 @@
 * `CAUSAL_METHODOLOGY.md`, `PREPROCESSING.md` & `MODEL_METRICS.md` — Technical notes on feature scaling, DoWhy DAG, EconML DML, and MSPE validation.
 * `DAX_MEASURES.md` — Power BI DAX formulas for revenue lift calculation.
 * `Eliminated competitor pricing spillover bias using causal inference.
+**Dataset Size:** 676 retail transaction records across multiple product categories.
