@@ -16,3 +16,5 @@
 **Feature Scaling:** Benchmarked Min-Max Normalization and Z-Score Standardization for price elasticity.
 Casual_DAG.png — Directed Acyclic Graph illustrating causal relationships between price, rating, and demand.
 **Dec 29 (Report Finalization):** Compiled 3-page executive PDF report with cover page and visual diagnostics.
+**Dec 30 (Mid-Review Evaluation):** Completed Week 1–2 review presentation and integrated mentor feedback on feature scaling.
+## Key Takeaways
