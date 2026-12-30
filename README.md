@@ -14,3 +14,4 @@
 **Pre-Treatment vs. Post-Treatment Split:** 321 baseline records vs. 355 intervention records.
 **Data Validation:** Verified missing values, schema consistency, and outlier bounds prior to modeling.
 **Feature Scaling:** Benchmarked Min-Max Normalization and Z-Score Standardization for price elasticity.
+Casual_DAG.png — Directed Acyclic Graph illustrating causal relationships between price, rating, and demand.
