@@ -1,1 +1,11 @@
 # Algorithmic-Pricing---Project
+## Repository Structure
+* `pricing_analysis.sql` — Standalone SQL queries for category-level pricing benchmarks and month-over-month revenue ranking.
+* `Week1_Causal_Graph_and_SQL.ipynb` — Exploratory SQL metrics, Causal DAG visualization, and pre/post-treatment dataset splitting.
+* `Week2_Synthetic_Control_and_DML.ipynb` — Double Machine Learning (DML) ATE estimation and Synthetic Control MSPE validation.
+* `Week3_Sensitivity_and_PowerBI_Export.ipynb` — Robustness sensitivity testing and counterfactual data export (`powerbi_pricing_results.csv`).
+* `Pricing_Dashboard.pbix` — Interactive Power BI executive report featuring custom DAX lift measures and category diagnostics.
+* `Causal_Pricing_Report.pdf` — Final executive summary and business recommendation report.
+* `EXECUTIVE_SUMMARY.md` & `BUSINESS_RECOMMENDATIONS.md` — Key financial outcomes (+$55.05K lift) and category-level pricing strategies.
+* `CAUSAL_METHODOLOGY.md`, `PREPROCESSING.md` & `MODEL_METRICS.md` — Technical notes on feature scaling, DoWhy DAG, EconML DML, and MSPE validation.
+* `DAX_MEASURES.md` — Power BI DAX formulas for revenue lift calculation.
