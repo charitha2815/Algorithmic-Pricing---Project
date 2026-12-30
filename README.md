@@ -28,6 +28,8 @@
 
 ## Future Scope
 * Automate daily pricing ingestion pipelines using scheduled SQL workflows.
+* Expand synthetic control testing across multi-region retail datasets.
+
 
 
 
