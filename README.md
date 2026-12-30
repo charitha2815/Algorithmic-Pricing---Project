@@ -12,3 +12,4 @@
 * `Eliminated competitor pricing spillover bias using causal inference.
 **Dataset Size:** 676 retail transaction records across multiple product categories.
 **Pre-Treatment vs. Post-Treatment Split:** 321 baseline records vs. 355 intervention records.
+ **Data Validation:** Verified missing values, schema consistency, and outlier bounds prior to modeling.
