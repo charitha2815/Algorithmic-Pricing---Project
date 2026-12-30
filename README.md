@@ -27,5 +27,7 @@
 * Combining SQL benchmarking, Causal ML, and Power BI DAX provides an auditable decision engine.
 
 ## Future Scope
+* Automate daily pricing ingestion pipelines using scheduled SQL workflows.
+
 
 
